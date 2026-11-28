@@ -1,0 +1,47 @@
+{
+ "cols": [
+  "hippocampus",
+  "wmh"
+ ],
+ "coef": [
+  -1.0589236597424512,
+  0.10115644831845329
+ ],
+ "intercept": -2.2520836836070197,
+ "cn_mean": -2.261050094103439,
+ "cn_sd": 1.0721186465448045,
+ "dropped": [
+  "ventricle"
+ ],
+ "corr_bad_direction": {
+  "hippocampus": {
+   "hippocampus": 1.0,
+   "wmh": 0.124,
+   "ventricle": 0.488
+  },
+  "wmh": {
+   "hippocampus": 0.124,
+   "wmh": 1.0,
+   "ventricle": 0.149
+  },
+  "ventricle": {
+   "hippocampus": 0.488,
+   "wmh": 0.149,
+   "ventricle": 1.0
+  }
+ },
+ "n_cn": 654,
+ "n_impaired": 134,
+ "target": "정상(CDR 0) vs 인지저하(CDR 0.5 이상), 영상과 365일 이내 CDR",
+ "cv_auc": {
+  "hippocampus": 0.7975306951481127,
+  "all": 0.7974508192980053,
+  "used": 0.7985827742023826
+ },
+ "cv": "5겹 교차검증 20번 평균",
+ "check": {
+  "cn_above_cut_pct": 5.963302752293578,
+  "impaired_above_cut_pct": 41.7910447761194
+ },
+ "note": "해마, 백질 병변 z를 합친 점수 (OASIS-3 정상 654명 대비, 교차검증 AUC 0.80, 해마만 0.80). 뇌실은 해마와 겹쳐 뺌"
+}

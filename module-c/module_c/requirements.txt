@@ -1,0 +1,10 @@
+numpy
+scipy
+nibabel
+scikit-learn
+matplotlib
+pandas
+openpyxl
+HD-BET            # Python 3.10 이상이면 2.x(nnU-Net 기반), 3.9 이하면 1.1이 설치됨. 두 버전 모두 지원
+# 검증(SynthSeg 비교)을 할 때만 필요:
+# tensorflow, tf-keras (TensorFlow와 같은 버전), git clone https://github.com/BBillot/SynthSeg

@@ -1,0 +1,82 @@
+{
+ "dice_vs_freesurfer": {
+  "mean": 0.778,
+  "CN": 0.793,
+  "CDR0.5": 0.77,
+  "CDR>=1": 0.739
+ },
+ "volume_vs_freesurfer": {
+  "r": 0.882,
+  "ratio": 0.946
+ },
+ "icv_vs_oasis_etiv": {
+  "r": 0.884,
+  "ratio_mean": 1.017,
+  "ratio_sd": 0.053,
+  "n_err_gt10pct": 14,
+  "ratio_CN": 1.022,
+  "ratio_CDR0.5": 1.015,
+  "ratio_CDR>=1": 1.007
+ },
+ "auc": {
+  "정상 기준표 z (나이, 성별, 추정ICV) ★최종": {
+   "CN vs AD": 0.814,
+   "CN vs CDR0.5": 0.734,
+   "CN vs 전체": 0.758
+  },
+  "정상 기준표 z (나이, 성별, OASIS eTIV)": {
+   "CN vs AD": 0.819,
+   "CN vs CDR0.5": 0.74,
+   "CN vs 전체": 0.763
+  },
+  "정상 기준표 z (나이와 성별)": {
+   "CN vs AD": 0.797,
+   "CN vs CDR0.5": 0.736,
+   "CN vs 전체": 0.755
+  },
+  "비율 부피/추정ICV": {
+   "CN vs AD": 0.837,
+   "CN vs CDR0.5": 0.757,
+   "CN vs 전체": 0.781
+  },
+  "비율 부피/OASIS eTIV": {
+   "CN vs AD": 0.838,
+   "CN vs CDR0.5": 0.74,
+   "CN vs 전체": 0.77
+  }
+ },
+ "auc_final_ci": {
+  "CN vs AD": [
+   0.712,
+   0.903
+  ],
+  "CN vs CDR0.5": [
+   0.653,
+   0.811
+  ],
+  "CN vs 전체": [
+   0.689,
+   0.82
+  ]
+ },
+ "normative_check": {
+  "cn_z_sd_loo": 1.05,
+  "cn_below_p5": 0.051,
+  "CDR0.5_below_p5": 0.3,
+  "CDR>=1_below_p5": 0.5,
+  "CDR0.5_below_p16": 0.5,
+  "CDR>=1_below_p16": 0.57
+ },
+ "qc": {
+  "flag_rate": 0.197,
+  "flag_rate_CN": 0.092,
+  "flag_rate_CDR0.5": 0.2,
+  "flag_rate_CDR>=1": 0.533,
+  "dice_flagged": 0.727,
+  "dice_unflagged": 0.789
+ },
+ "runtime_s": {
+  "median": 84.1,
+  "max": 221.4
+ }
+}

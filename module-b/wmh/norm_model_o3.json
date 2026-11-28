@@ -1,0 +1,71 @@
+{
+ "lesion_volume_ml": {
+  "y": "log(lesion_volume_ml + eps)",
+  "eps": 0.1,
+  "cols": [
+   "age",
+   "sexM",
+   "icv_cm3",
+   "scanner:TrioTim"
+  ],
+  "coef": [
+   -3.046072593366816,
+   0.047414654683420675,
+   0.15015787120659038,
+   0.0009928941984284345,
+   0.6606399127411678
+  ],
+  "sd": 0.937247564481824,
+  "sd_by_scanner": {
+   "Biograph_mMR": 0.9229945770768231,
+   "MAGNETOM_Vida": 1.3004458886222303,
+   "TrioTim": 0.6775327329192868
+  }
+ },
+ "age_range": [
+  42,
+  93
+ ],
+ "n_cn": 657,
+ "reference": "OASIS-3 정상(CDR 0), 3T",
+ "selection": "사람당 첫 세션, FLAIR + T1 이 있는 세션, 영상과 365일 이내 CDR",
+ "segmentation": "fixed_ref 정규화 (wmh/ref_o3.json)",
+ "icv_source": "모듈 A 두개내 부피 (cm3)",
+ "scanner_base": "Biograph_mMR",
+ "scanners": [
+  "Biograph_mMR",
+  "MAGNETOM_Vida",
+  "TrioTim"
+ ],
+ "z_cut": 1.645,
+ "age_rho_cn": {
+  "rho": 0.3309500292878632,
+  "p": 2.9466169769679078e-18
+ },
+ "loo_check": {
+  "all": {
+   "n": 657,
+   "mean": 0.0009364069127290442,
+   "sd": 1.0082129477836617,
+   "frac_above_cut": 0.0563165905631659
+  },
+  "Biograph_mMR": {
+   "n": 403,
+   "mean": 0.004269742597870745,
+   "sd": 1.0084159659969647,
+   "frac_above_cut": 0.05955334987593052
+  },
+  "MAGNETOM_Vida": {
+   "n": 94,
+   "mean": -0.012125468422326117,
+   "sd": 1.0123742697794533,
+   "frac_above_cut": 0.0425531914893617
+  },
+  "TrioTim": {
+   "n": 160,
+   "mean": 0.0002144194151232792,
+   "sd": 1.0115318518485612,
+   "frac_above_cut": 0.05625
+  }
+ }
+}

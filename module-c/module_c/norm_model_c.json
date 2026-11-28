@@ -1,0 +1,35 @@
+{
+ "ventricle_volume_ml": {
+  "y": "log(ventricle_volume_ml)",
+  "cols": [
+   "age",
+   "sexM",
+   "log_brain_mask_ml"
+  ],
+  "coef": [
+   -22.750530762205038,
+   0.03746625795401953,
+   -0.07901435309821683,
+   3.2453552140066675
+  ],
+  "sd": 0.5471673769503762
+ },
+ "age_range": [
+  42.7,
+  92.4
+ ],
+ "n_cn": 665,
+ "reference": "OASIS-3 정상(CDR 0), 3T",
+ "selection": "사람당 첫 T1+FLAIR 세션, 영상과 365일 이내 CDR",
+ "icv_source": "HD-BET 뇌 마스크 부피 (mL)",
+ "z_cut": 1.645,
+ "loo_check": {
+  "folds": 10,
+  "z_mean": -0.002,
+  "z_sd": 1.007,
+  "above_1645_pct": 3.5
+ },
+ "created": "2026-11-18",
+ "hdbet_version": "2.0.1",
+ "hdbet_tta": true
+}

@@ -1,0 +1,48 @@
+{
+  "_note": "형식 확인용 가짜 값입니다. 실제 사람 데이터가 아닙니다. 필드 구조는 A v0.3.2, B v0.4, C 1.1.0 코드 기준이고, summary는 통합 스크립트가 만들 부분(초안)입니다.",
+  "neuroscope_version": "0.1",
+  "subject": {"id": "sample_01", "age": 76, "sex": "F", "scanner": "TrioTim"},
+  "summary": {
+    "hippocampus": {"z": -2.30, "percentile": 1.1, "status": "위축 의심", "near_cutoff": false, "usable": true},
+    "wmh":         {"z": 1.85,  "percentile": 96.8, "status": "많음", "lesion_volume_ml": 14.2, "usable": true},
+    "ventricle":   {"z": 0.60,  "percentile": 72.6, "status": "정상 범위", "ventricle_volume_ml": 38.5, "usable": true},
+    "status_rule": "해마: z < -1.645 위축 의심, -1.645~-1 경계, 그 외 정상 범위 / WMH, 뇌실: z > 1.645 많음/큼, 1~1.645 경계, 그 외 정상 범위",
+    "findings": ["해마 부피가 나이, 성별, 머리 크기가 같은 정상인 하위 5% 안에 있음", "백질 병변이 같은 나이 정상인 상위 5% 안에 있음 (혈관성 변화 가능성)"],
+    "composite": null,
+    "composite_note": "종합 점수는 13주차 분석 후 결정",
+    "warnings": []
+  },
+  "A_hippocampus": {
+    "module": "A_hippocampus", "version": "0.3.2",
+    "subject": {"age": 76, "sex": "F"},
+    "hippocampus": {"left_mm3": 2980, "right_mm3": 3170, "total_mm3": 6150, "asymmetry_pct": -6.2, "asymmetry_unusual": false},
+    "icv": {"cm3": 1402.0, "method": "brain-region similarity registration, 10 atlases", "spread_pct": 3.1},
+    "normative": {"reference": "OASIS-3 정상(CDR 0), 3T, 장비 항(TrioTim 여부) 포함 42~93세, n=678",
+                  "z": -2.30, "percentile": 1.1, "expected_mm3": 7720.0, "scanner": "TrioTim", "scanner_trio": true,
+                  "z_left": -2.41, "percentile_left": 0.8, "z_right": -1.95, "percentile_right": 2.6,
+                  "age_in_range": true, "near_cutoff": false},
+    "interpretation": "해마 부피가 같은 조건 정상인 하위 1% 수준, 위축 의심",
+    "qc": {"ok": true, "usable": true, "flags": [], "notes": []},
+    "figure": "overlay.png"
+  },
+  "B_wmh": {
+    "module": "B_wmh", "version": "0.4",
+    "subject": {"age": 76, "sex": "F", "icv_cm3": 1402.0},
+    "wmh": {"lesion_volume_ml": 14.2, "pv_volume_ml": 9.8, "deep_volume_ml": 4.4, "lesion_count": 23,
+            "largest_lesion_ml": 3.1, "periventricular_mm": 10, "ventricle_source": "module_c"},
+    "reference_only": {"lesion_load_pct": 3.4, "territory_volume_ml": 418.0},
+    "normative": {"z": 1.85, "percentile": 96.8, "expected": 5.6,
+                  "reference": "OASIS-3 정상(CDR 0) 51~93세, n=114", "age_in_range": true},
+    "qc": {"usable": true, "flags": []},
+    "mask": "wmh_mask.nii.gz"
+  },
+  "C_ventricle": {
+    "module": "C_ventricle", "module_version": "1.1.0",
+    "ventricle_volume_ml": 38.5, "brain_mask_volume_ml": 1255.0, "ventricle_ratio_pct": 3.07,
+    "evans_index": 0.28, "evans_enlarged": false, "lateral_asymmetry": 0.06,
+    "normative": {"z": 0.60, "percentile": 72.6, "expected": 30.1,
+                  "reference": "OASIS-3 정상(CDR 0) 46~89세, n=139", "age_in_range": true},
+    "qc_flags": [], "needs_review": false,
+    "files": {"ventricle_mask": "sample_01_ventricles.nii.gz", "overlay_png": "sample_01_overlay.png"}
+  }
+}

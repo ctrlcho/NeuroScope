@@ -1,0 +1,18 @@
+# 모듈 B 파이프라인 의존성
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+nibabel>=5.0
+pandas>=2.0
+matplotlib>=3.7
+pillow>=10.0
+
+# --- 2단계: WMH 챌린지 2017 (FLAIR + 전문가 정답) 용 추가 ---
+# 두개골 제거(MNI 템플릿 정합)와 조직분할(Atropos), N4 바이어스 보정에 쓴다.
+# WMH 챌린지 데이터는 OASIS-1 과 달리 뇌 마스크, 조직분할이 딸려오지 않는다.
+#
+#   맥(Apple Silicon):  pip install antspyx          # 0.6.x 휠 있음
+#   리눅스 aarch64:      0.4.2 휠만 있다. 소스 빌드는 몇 시간 걸리므로 휠을 직접 받는다
+#     python3 -c "import json,urllib.request;d=json.load(urllib.request.urlopen('https://pypi.org/pypi/antspyx/0.4.2/json'));print([f['url'] for f in d['urls'] if 'cp310' in f['filename'] and 'aarch64' in f['filename']][0])"
+antspyx>=0.4.2
